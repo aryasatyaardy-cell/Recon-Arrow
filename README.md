@@ -8,6 +8,7 @@ Inspired by Sova's recon dart from valorant
 - INMP441
 - BMI Gyroscope sensor
 - 20mm x 30mm LiPo battery
+- 8 lots of 5mm diameter spring (the tiny one)
 
 My first plan is to use gps module but due to budget, I'm unable to afford it :(
 
