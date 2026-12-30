@@ -1,0 +1,15 @@
+Electronics and hardware,,,
+Part,Qty,Price in USD,Link
+Seeed Studio XIAO ESP32 board,1,7.49,https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?srsltid=AY6E960DZfPpdW9TNU56xrKL6F3ACIz36V0l9fjwS4PRXCoFcxHotaif
+INMP441 I2S microphone,1,5.89,https://www.amazon.com/Fidelities-Omnidirectional-Microphones-Capturing-Surround/dp/B0H9X4R48P/ref=sr_1_10?crid=3BXMU8F7Q13PS&dib=eyJ2IjoiMSJ9.QE9Zfr54bGqTguwtgUSKCa5BOOYt3PDNHFbsOZItC-ZEW0B22mLk7RnP1D5xsycEvnIynzOTl5YVQp6-7PFYqXXKa9-7KXXFJU6yYwjpy1iyNcyhTieVQa-1E1qCrS5BsI2u3TqUJrngXq6w1GFto4tPyvkQPrapyKshBowZMeZa6qcvBHsespHQxzRpRAx4NJeYJYXBL6qk0nCY7oYU-2lpOj_JpiZ_10yEAuO8racONUH1sdBqXkGdZTnfYhE7zzSnoaPuTKg1Ey04yLxgAflc-OqH35frG4EZK9zfwP0.fscDubU1daA-GRNODZoR4eByCVvHQ9cO0-E9RM_o6mE&dib_tag=se&keywords=INMP441%2BI2S%2Bmicrophone&qid=1798594822&sprefix=inmp441%2Bi2s%2Bmicrophone%2Caps%2C530&sr=8-10&th=1
+BMI gyroscope sensor,1,1.4,https://www.amazon.com/5PCS-GY-BMI160-BMI160-6DOF-Sensor/dp/B0GWRFTRNT/ref=sr_1_2?crid=1BVWCEBEA1MOS&dib=eyJ2IjoiMSJ9.SW1gLBfIMnHwYeupefpMjXzTeiavsmPUfWrK-kNKHUxMhlaVA0p82Ysig6aCANU9a3r-cgt50XTmMAl9Bksdjmkj-1lQSm71c4GqjBSFHq82kH6TKN9sQj7OO-ULCH01QXzT9e0UWwxsC2IVlkUcNA.NNwFNPWU0AH-iRZCweXZ63oJA6AuLXumK5LyKV3IFXI&dib_tag=se&keywords=GY-BMI160+IMU&qid=1798594768&sprefix=gy-bmi160+imu%2Caps%2C400&sr=8-2
+"1S LiPo, 3.7 V 1000 mAh (not the exact model I use but might work as this have similar spesification)",1,39.95,https://www.amazon.com/YTKavq-1000mAh-503450-Rechargeable-Connector/dp/B0HPC8VDLB/ref=sr_1_1?dib=eyJ2IjoiMSJ9.LEtozEG-4W8U3P3vGB1KkOsy9AmeHDvyCnlo93mz6-Y1lqaEza4LFwYZQNj4YVFxUxBV4Hsxl9utU3kTClhuJtaPx_gcxQ0BHbjGD4VYZfKBS4uHxu0A18nbIotNFHKhEeKDgriONbuVX1MAWfatDA-0npW2BwFLkophlY2FyhexphUpFfjeaoB4616fLdtaNLD4OY1Pesr95O_xHpZwmcPGSzcRY6Ktdu9gwqNf7YA._EvLxQRofX23W6SqNBl7BpiYYhYIs8yfq0wqOv7Z_ow&dib_tag=se&keywords=3.7v%2B1000mah%2Bbattery&qid=1798595058&sr=8-1&th=1
+"Small spring, 5 mm diameter",8,5.49,https://www.amazon.com/uxcell-Compression-Spring-Stainless-Length/dp/B0C33BBRDT/ref=sr_1_3?crid=1GOEH4664PF7H&dib=eyJ2IjoiMSJ9.yrL0sdSXfYcSPJZvM8js93nW-Sb5PrEGrsSqUAfDeyHojngskIPU5O3Nrj2NuQj4XfU0IJBnzZEIu-IR1UkmwwD0A5ejEhnC9jdXo8mqbrrn8lZR2rlcKhgzo8ZNaS7Wi6_g92SOWfeJJcdLJOfvjVQoZFTs2xwhtWfDmPspNZ8Btpo1watlAD5_JRegqf15_17UjCXc8oBSZrwL-kuKwFcRLhuRFNqqnpjWrNIamEw.Acd2Kp0VXqgT5-jZzGCCY03VrgrhdmVM8kvc2NHaLL8&dib_tag=se&keywords=Small+spring%2C+5+mm+diameter&qid=1798597145&sprefix=small+spring%2C+5+mm+diameter%2Caps%2C473&sr=8-3
+Total,12,60.22,
+,,,
+Printed and body parts,,,
+Part,Qty,File,Link
+Outside part,1,V1.2 - Part 3.step,https://github.com/aryasatyaardy-cell/Recon-Arrow/blob/main/V1.2%20(final%20in%20.step%20format)/V1.2%20-%20Part%203.step
+Inside part,1,V1.2 - Inside V1.1.step,https://github.com/aryasatyaardy-cell/Recon-Arrow/blob/main/V1.2%20(final%20in%20.step%20format)/V1.2%20-%20Inside%20V1.1.step
+"Arrow body, about 800 mm long",1,V1.2 - Arrow.step,https://github.com/aryasatyaardy-cell/Recon-Arrow/blob/main/V1.2%20(final%20in%20.step%20format)/V1.2%20-%20Arrow.step
+Total,3,,
