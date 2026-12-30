@@ -1,6 +1,10 @@
 # Recon Arrow
 This arrow is designed to be launched and collect sound data from the surrounding area, designed to wait in an area for potential victim of natural disaster
 
+<img width="793" height="692" alt="image" src="https://github.com/user-attachments/assets/62ff8c9d-fe38-46a0-a30c-bf31debea0e2" />
+
+<img width="793" height="692" alt="image" src="https://github.com/user-attachments/assets/a9e3a6b0-5b34-4d7c-acb5-75b476465601" />
+
 Inspired by Sova's recon dart from valorant
 
 ## Hardware that you need
