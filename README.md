@@ -14,6 +14,8 @@ Inspired by Sova's recon dart from valorant
 - 20mm x 30mm LiPo battery
 - 8 lots of 5mm diameter spring (the tiny one)
 
+.STEP file can be found in [here](https://github.com/aryasatyaardy-cell/Recon-Arrow/blob/main/V1.2%20(final).zip)
+
 My first plan is to use gps module but due to budget, I'm unable to afford it
 
 And also, this project is a conceptual plan
