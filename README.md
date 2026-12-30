@@ -16,6 +16,8 @@ Inspired by Sova's recon dart from valorant
 
 .STEP file can be found in [here](https://github.com/aryasatyaardy-cell/Recon-Arrow/blob/main/V1.2%20(final).zip)
 
+there may be lots of spring but they all the same lol
+
 My first plan is to use gps module but due to budget, I'm unable to afford it
 
 And also, this project is a conceptual plan
